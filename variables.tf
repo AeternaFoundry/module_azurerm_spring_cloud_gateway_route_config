@@ -22,6 +22,11 @@ Optional:
         - title (optional)
         - token_relay (optional)
         - uri (optional)
+    - timeouts (block):
+        - create (optional)
+        - delete (optional)
+        - read (optional)
+        - update (optional)
 EOT
 
   type = map(object({
@@ -46,6 +51,12 @@ EOT
       token_relay            = optional(bool)
       uri                    = optional(string)
     })))
+    timeouts = optional(object({
+      create = optional(string)
+      delete = optional(string)
+      read   = optional(string)
+      update = optional(string)
+    }))
   }))
   validation {
     condition = alltrue([
