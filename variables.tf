@@ -64,7 +64,7 @@ EOT
         contains(["HTTP", "HTTPS"], v.protocol)
       )
     ])
-    error_message = "must be one of: HTTP, HTTPS"
+    error_message = "must be one of: \"HTTP\", \"HTTPS\""
   }
   validation {
     condition = alltrue([
